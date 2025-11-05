@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100vh;
+    background-color: #f4f9f7;
+}
+.container span{
+    font-size: 40px;
+    font-weight: 500;
+}
+button:hover{
+    opacity: 0.8;
+}
